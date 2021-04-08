@@ -1,39 +1,36 @@
 ---
 # Display name
-title: Nelson Bighetti
+title: Tirthankar Bandyopadhyay
 
 # Is this the primary user of the site?
 superuser: true
 
 # Role/position/tagline
-role: Professor of Artificial Intelligence
+role: Senior Research Scientist
 
 # Organizations/Affiliations to show in About widget
 organizations:
-- name: Stanford University
-  url: https://www.stanford.edu/
+- name: CSIRO
+  url: https://www.csiro.au/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include distributed robotics, mobile computing and programmable matter.
+bio: My research interests include developing and deploying motion planning and navigation algorithms to field robots in extreme environments.
 
 # Interests to show in About widget
 interests:
-- Artificial Intelligence
-- Computational Linguistics
-- Information Retrieval
+- Field Robotics: Climbing robots, Forest robots, Legged robots
+- Planning under uncertainty
+- Motion Planning
 
 # Education to show in About widget
 education:
   courses:
-  - course: PhD in Artificial Intelligence
-    institution: Stanford University
-    year: 2012
-  - course: MEng in Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    year: 2009
-  - course: BSc in Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    year: 2008
+  - course: PhD in Robotics
+    institution: National University of Singapore
+    year: 2010
+  - course: B.Tech in Mechanical Engineering
+    institution: Indian Institute of Technology, Kanpur
+    year: 2001
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -43,18 +40,18 @@ social:
 - icon: envelope
   icon_pack: fas
   link: '/#contact'
-- icon: twitter
-  icon_pack: fab
-  link: https://twitter.com/GeorgeCushen
-- icon: graduation-cap  # Alternatively, use `google-scholar` icon from `ai` icon pack
+#- icon: twitter
+#  icon_pack: fab
+#  link: https://twitter.com/GeorgeCushen
+- icon: google-scholar  # Alternatively, use `google-scholar` icon from `ai` icon pack
   icon_pack: fas
-  link: https://scholar.google.co.uk/citations?user=sIwtMXoAAAAJ
-- icon: github
-  icon_pack: fab
-  link: https://github.com/gcushen
+  link: https://scholar.google.com.au/citations?user=MHPQL-QAAAAJ
+#- icon: github
+#  icon_pack: fab
+#  link: https://github.com/gcushen
 - icon: linkedin
   icon_pack: fab
-  link: https://www.linkedin.com/
+  link: www.linkedin.com/in/tirthabandy
 
 # Link to a PDF of your resume/CV.
 # To use: copy your resume to `static/media/resume.pdf`, enable `ai` icons in `params.toml`, 
@@ -67,11 +64,13 @@ social:
 email: ""
 
 # Highlight the author in author lists? (true/false)
-highlight_name: false
+highlight_name: true
 ---
 
-Nelson Bighetti is a professor of artificial intelligence at the Stanford AI Lab. His research interests include distributed robotics, mobile computing and programmable matter. He leads the Robotic Neurobiology group, which develops self-reconfiguring robots, systems of self-organizing robots, and mobile sensor networks.
+Tirtha is a Senior Research Scientist at the Robotics and Autonomous Systems Group (RASG) focusing on robust robot locomotion and mobility for field robots. At RASG, he is the principal research investigator for climbing robotics where he explores the interplay between robust adhesion, robot morphology and mobility of high dimensional multi-limbed robots in complex 3-D discontinuous natural and man-made structures. In this capacity he supervises PhD students, leads and contributes to various research and industry projects on the topic of locomotion and robot navigation.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed neque elit, tristique placerat feugiat ac, facilisis vitae arcu. Proin eget egestas augue. Praesent ut sem nec arcu pellentesque aliquet. Duis dapibus diam vel metus tempus vulputate.
+Prior to joining CSIRO, he was a post-doctoral fellow at SMART, Singapore developing mobility on demand solutions for self-driving vehicles that took into account pedestrian intentions to navigate safely in a crowded environment.  He also led the work in SMART on navigation on autonomous surface vessels in choppy Singapore waters.
+
+At the Robotics Group, Tirtha initiated the multi-limbed climbing robotics research. Since 2016, he led a team of robotics engineers and scientists towards the development of highly flexible magnetic foot multi-limbed inspection robot (Magneto) that went on to win the First prize in Sprint Robotics 2019 for the New Innovative Technology in Inspection, Maintenance or Cleaning category. Magneto is now being licensed by an Australian SME for commercial development.
 
 {{< icon name="download" pack="fas" >}} Download my {{< staticref "media/demo_resume.pdf" "newtab" >}}resumé{{< /staticref >}}.
