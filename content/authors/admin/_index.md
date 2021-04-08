@@ -18,7 +18,7 @@ bio: My research interests include developing and deploying motion planning and 
 
 # Interests to show in About widget
 interests:
-- Field Robotics: Climbing robots, Forest robots, Legged robots
+- Field Robotics, Self Driving Vehicles, Climbing robots, Forest robots, Legged robots
 - Planning under uncertainty
 - Motion Planning
 
