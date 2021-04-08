@@ -19,8 +19,8 @@ bio: My research interests include developing and deploying motion planning and 
 # Interests to show in About widget
 interests:
 - Field Robotics, Self Driving Vehicles, Climbing robots, Forest robots, Legged robots
-- Planning under uncertainty
-- Motion Planning
+- Planning and learning under uncertainty
+- Discovering unknown problems in field robotics
 
 # Education to show in About widget
 education:
@@ -37,9 +37,9 @@ education:
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "/#contact" for contact widget.
 social:
-- icon: envelope
-  icon_pack: fas
-  link: '/#contact'
+#- icon: envelope
+#  icon_pack: fas
+#  link: '/#contact'
 #- icon: twitter
 #  icon_pack: fab
 #  link: https://twitter.com/GeorgeCushen
@@ -51,7 +51,7 @@ social:
 #  link: https://github.com/gcushen
 - icon: linkedin
   icon_pack: fab
-  link: www.linkedin.com/in/tirthabandy
+  link: https://www.linkedin.com/in/tirthabandy
 
 # Link to a PDF of your resume/CV.
 # To use: copy your resume to `static/media/resume.pdf`, enable `ai` icons in `params.toml`, 
