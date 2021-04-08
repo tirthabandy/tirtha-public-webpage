@@ -73,4 +73,3 @@ Prior to joining CSIRO, he was a post-doctoral fellow at SMART, Singapore develo
 
 At the Robotics Group, Tirtha initiated the multi-limbed climbing robotics research. Since 2016, he led a team of robotics engineers and scientists towards the development of highly flexible magnetic foot multi-limbed inspection robot (Magneto) that went on to win the First prize in Sprint Robotics 2019 for the New Innovative Technology in Inspection, Maintenance or Cleaning category. Magneto is now being licensed by an Australian SME for commercial development.
 
-#{{< icon name="download" pack="fas" >}} Download my {{< staticref "media/demo_resume.pdf" "newtab" >}}resumé{{< /staticref >}}.
