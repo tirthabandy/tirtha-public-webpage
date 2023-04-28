@@ -26,15 +26,15 @@ interests:
 - Planning and learning under uncertainty
 - Discovering unknown problems in field robotics
 
-# Education to show in About widget
-education:
-  courses:
-  - course: PhD in Robotics
-    institution: National University of Singapore
-    year: 2010
-  - course: B.Tech in Mechanical Engineering
-    institution: Indian Institute of Technology, Kanpur
-    year: 2001
+# # Education to show in About widget
+# education:
+#   courses:
+#   - course: PhD in Robotics
+#     institution: National University of Singapore
+#     year: 2010
+#   - course: B.Tech in Mechanical Engineering
+#     institution: Indian Institute of Technology, Kanpur
+#     year: 2001
 
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/getting-started/page-builder/#icons
