@@ -44,13 +44,13 @@ social:
 #  icon_pack: fab
 #  link: https://twitter.com/GeorgeCushen
 - icon: google-scholar  # Alternatively, use `google-scholar` icon from `ai` icon pack
-  icon_pack: fas
+  icon_pack: ai
   link: https://scholar.google.com.au/citations?user=MHPQL-QAAAAJ
 #- icon: github
 #  icon_pack: fab
 #  link: https://github.com/gcushen
 - icon: linkedin
-  icon_pack: fab
+  icon_pack: ai
   link: https://www.linkedin.com/in/tirthabandy
 
 # Link to a PDF of your resume/CV.
