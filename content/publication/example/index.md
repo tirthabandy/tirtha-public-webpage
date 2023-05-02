@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "An example conference paper"
 
 # Authors
