@@ -11,7 +11,7 @@ authors:
 - Karsten Hoehn
 - Alberto Elfes
 date: "2018-10-01"
-doi: "978-1-5386-8094-0"
+doi: "10.1109/IROS.2018.8593891"
 
 # Schedule page publish date (NOT publication's date).
 # publishDate: "2017-01-01T00:00:00Z"
