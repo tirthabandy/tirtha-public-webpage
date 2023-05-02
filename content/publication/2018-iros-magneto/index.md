@@ -1,7 +1,7 @@
 ---
 title: "Magneto: A Versatile Multi-Limbed Inspection Robot"
 authors:
-- tirtha
+- admin
 - Ryan Steindl 
 - Fletcher Talbot
 - Navinda Kottege

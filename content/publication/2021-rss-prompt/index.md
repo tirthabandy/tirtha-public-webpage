@@ -2,7 +2,7 @@
 title: "Magneto: A Versatile Multi-Limbed Inspection Robot"
 authors:
 - Tobias Low
-- tirtha
+- admin
 - Jason Williams
 - Paulo V K Borges
 date: "2021-07-01"
