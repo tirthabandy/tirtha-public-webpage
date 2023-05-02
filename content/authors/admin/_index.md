@@ -22,19 +22,21 @@ bio: My research interests include developing and deploying motion planning and 
 
 # Interests to show in About widget
 interests:
-- Field Robotics, Self Driving Vehicles, Climbing robots, Forest robots, Legged robots
-- Planning and learning under uncertainty
-- Discovering unknown problems in field robotics
+- Field Robotics, 
+- Navigation, Locomotion and Mobile Manipulation,
+- Planning and learning under uncertainty,
+- Motion planning and control,
+- Robot world interaction
 
-# # Education to show in About widget
-# education:
-#   courses:
-#   - course: PhD in Robotics
-#     institution: National University of Singapore
-#     year: 2010
-#   - course: B.Tech in Mechanical Engineering
-#     institution: Indian Institute of Technology, Kanpur
-#     year: 2001
+# Education to show in About widget
+education:
+  courses:
+  - course: PhD in Robotics
+    institution: National University of Singapore
+    # year: 2010
+  - course: B.Tech in Mechanical Engineering
+    institution: Indian Institute of Technology, Kanpur
+    # year: 2001
 
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/getting-started/page-builder/#icons
