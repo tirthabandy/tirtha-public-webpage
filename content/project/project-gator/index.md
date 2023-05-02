@@ -4,6 +4,7 @@ title: Autonomous Navigation with CSIRO-AGV
 summary: The project develops science of navigation for an AGV in unstructured and natural environments.
 tags:
 - AGV
+- Navigation
 date: "2016-04-27T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).
@@ -14,10 +15,10 @@ image:
   # focal_point: Smart
 
 links:
-- icon: twitter
-  icon_pack: fab
-  name: Follow
-  url: https://research.csiro.au/robotics/gator/
+# - icon: twitter
+#   icon_pack: fab
+#   name: Follow
+url: https://research.csiro.au/robotics/gator/
 # url_code: ""
 # url_pdf: ""
 # url_slides: ""

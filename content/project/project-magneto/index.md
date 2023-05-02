@@ -1,10 +1,11 @@
 ---
 draft: false
-title: Autonomous Navigation with CSIRO-AGV
+title: Magnapods - Highly Flexible Inspection Robots
 summary: The project develops science of climbing for inspection of confined and complex 3-D ferrous environments
 tags:
-- Magneto
-date: "2016-04-27T00:00:00Z"
+# - Magneto
+- Legged robots
+# date: "2016-04-27T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).
 external_link: ""
@@ -14,10 +15,10 @@ image:
   # focal_point: Smart
 
 links:
-- icon: twitter
-  icon_pack: fab
-  name: Follow
-  url: "https://www.csiro.au/en/research/technology-space/robotics/magneto"
+# - icon: robot
+#   icon_pack: fab
+#   name: Follow
+url: "https://www.csiro.au/en/research/technology-space/robotics/magneto"
 # url_code: ""
 # url_pdf: ""
 # url_slides: ""
