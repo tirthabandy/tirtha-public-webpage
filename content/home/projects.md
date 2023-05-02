@@ -28,8 +28,10 @@ content:
   filter_button:
   - name: All
     tag: '*'
-  - name: Deep Learning
-    tag: Deep Learning
+  - name: AGV
+    tag: AGV
+  - name: Magneto
+    tag: Magneto
   - name: Other
     tag: Demo
 
