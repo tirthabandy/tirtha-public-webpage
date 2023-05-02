@@ -4,7 +4,7 @@ title: Magnapods - Highly Flexible Inspection Robots
 summary: The project develops science of climbing for inspection of confined and complex 3-D ferrous environments
 tags:
 - Magneto
-- Legged robots
+# - Legged robots
 # date: "2016-04-27T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).

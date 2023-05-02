@@ -4,7 +4,7 @@ title: Autonomous Navigation with CSIRO-AGV
 summary: The project develops science of navigation for an AGV in unstructured and natural environments.
 tags:
 - AGV
-- Navigation
+# - Navigation
 date: "2016-04-27T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).
