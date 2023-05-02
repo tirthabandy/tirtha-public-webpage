@@ -10,11 +10,11 @@ authors:
 - James Barker 
 - Karsten Hoehn
 - Alberto Elfes
-date: "2013-07-01T00:00:00Z"
-doi: ""
+date: "2018-10-01"
+doi: "978-1-5386-8094-0/18"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2017-01-01T00:00:00Z"
+# publishDate: "2017-01-01T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -39,13 +39,13 @@ links:
 - name: Publication page
   url: https://research.csiro.au/robotics/paper-magneto-a-versatile-multi-limbed-inspection-robot/
 url_pdf: https://research.csiro.au/robotics/wp-content/uploads/sites/96/2018/09/Magneto_IROS18_Paper.pdf
-url_code: '#'
-url_dataset: '#'
-url_poster: '#'
-url_project: ''
+# url_code: '#'
+# url_dataset: '#'
+# url_poster: '#'
+url_project: 'project-magneto'
 url_slides: ''
-url_source: '#'
-url_video: '#'
+# url_source: '#'
+url_video: 'https://www.youtube.com/watch?v=50uX6hUajYA'
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder. 
