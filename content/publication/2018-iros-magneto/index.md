@@ -1,7 +1,7 @@
 ---
 title: "Magneto: A Versatile Multi-Limbed Inspection Robot"
 authors:
-- admin
+- tirtha
 - Ryan Steindl 
 - Fletcher Talbot
 - Navinda Kottege
@@ -11,7 +11,7 @@ authors:
 - Karsten Hoehn
 - Alberto Elfes
 date: "2018-10-01"
-doi: "978-1-5386-8094-0/18"
+doi: "978-1-5386-8094-0"
 
 # Schedule page publish date (NOT publication's date).
 # publishDate: "2017-01-01T00:00:00Z"
