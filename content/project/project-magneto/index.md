@@ -3,7 +3,7 @@ draft: false
 title: Magnapods - Highly Flexible Inspection Robots
 summary: The project develops science of climbing for inspection of confined and complex 3-D ferrous environments
 tags:
-# - Magneto
+- Magneto
 - Legged robots
 # date: "2016-04-27T00:00:00Z"
 
@@ -18,11 +18,13 @@ links:
 # - icon: robot
 #   icon_pack: fab
 #   name: Follow
-url: "https://www.csiro.au/en/research/technology-space/robotics/magneto"
+- name: Project Page
+  url: "https://www.csiro.au/en/research/technology-space/robotics/magneto"
 # url_code: ""
 # url_pdf: ""
 # url_slides: ""
-url_video: "https://www.youtube.com/watch?v=nMrjjjFdH4U&t=6s"
+  url_video: "https://www.youtube.com/watch?v=nMrjjjFdH4U&t=6s"
+
 
 # Slides (optional).
 #   Associate this project with Markdown slides.
