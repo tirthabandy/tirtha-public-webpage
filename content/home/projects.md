@@ -34,12 +34,14 @@ content:
     tag: AGV
   - name: Magneto
     tag: Magneto
+  # - name: Modular Robots
+  #   tag: neywheel
   # - name: Marine Robotics
   #   tag: Marine
   # - name: Mobility-On-Demand
   #   tag: MoD
-  - name: Other
-    tag: Demo, Marine
+  - name: Others
+    tag: neywheel
 
 design:
   # Choose how many columns the section has. Valid values: '1' or '2'.

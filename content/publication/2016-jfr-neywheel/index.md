@@ -30,8 +30,8 @@ abstract: Robotic inspection often relies on building custom platforms for each 
 # summary: This paper presents Magneto a novel quadruped climbing robot with 3-DoF per limb, a passively compliant feet and permanent-electromagetic feet for magnetic adhesion. We show a system which is able to peform dexterous climbing by adapting its body shape and use its limb for inspecting complex 3-D structures.
 
 tags:
-- Source Themes
-featured: false
+- neywheel
+featured: true
 
 links:
 - name: Publication page
