@@ -40,7 +40,7 @@ The use of private vehicles had approached its limits to meet personal mobility 
 ![Alt text](/images/NUSCampus.jpg)
 The picture shows a typical environment of a campus scene (NUS) where an autonomous vehicle has to navigate in the presence of various kinds of vehicles, and numerous pedestrians on the road.
 
-[![An overview video of our autonomous mobility on demand platform operating in the NUS campus with narration](https://img.youtube.com/vi/q0YDJm8IF4k/0.jpg)](https://www.youtube.com/watch?v=q0YDJm8IF4k)
+<!-- [![An overview video of our autonomous mobility on demand platform operating in the NUS campus with narration](https://img.youtube.com/vi/q0YDJm8IF4k/0.jpg)](https://www.youtube.com/watch?v=q0YDJm8IF4k) -->
 
 
 
