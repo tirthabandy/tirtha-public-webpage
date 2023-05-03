@@ -1,6 +1,6 @@
 ---
 draft: false
-title: Autonomous Navigation with CSIRO-AGV
+title: Navigation in Natural Environments with CSIRO-AGV
 summary: The project develops science of navigation for an AGV in unstructured and natural environments.
 tags:
 - AGV
