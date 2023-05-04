@@ -1,7 +1,7 @@
 ---
 draft: false
-title: Field Mobile Manipulation
-summary: The project develops science of enabling mobile manipulation in natural environments.
+title: Robot Vegetation Physical Interaction
+summary: The project develops science modeling plant deformations for manipulation and navigation in natural environments.
 tags:
 - Field Manipulation
 date: "2022"

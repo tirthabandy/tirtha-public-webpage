@@ -6,7 +6,7 @@ authors:
 - admin
 - Luis Sentis
 date: "2023-06-01"
-doi: "10.15607/RSS.2021.XVII.058"
+# doi: "10.15607/RSS.2021.XVII.058"
 isbn: "979-8-3503-2365-8/23"
 
 # Schedule page publish date (NOT publication's date).
