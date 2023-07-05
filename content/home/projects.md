@@ -32,7 +32,7 @@ content:
     tag: Field Manipulation  
   - name: Autonomous Vehicles
     tag: AGV
-  - name: Magneto
+  - name: Legged Robots
     tag: Magneto
   # - name: Modular Robots
   #   tag: neywheel
