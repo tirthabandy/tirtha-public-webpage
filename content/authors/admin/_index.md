@@ -10,11 +10,11 @@ last_name: Bandyopadhyay
 superuser: true
 
 # Role/position/tagline
-role: Senior Research Scientist
+role: Principal Research Scientist & Team Leader, Robotic Autonomy
 
 # Organizations/Affiliations to show in About widget
 organizations:
-- name: CSIRO
+- name: CSIRO Technology
   url: https://people.csiro.au/B/T/Tirtha-Bandy
 
 # Short bio (displayed in user profile at end of posts)
@@ -22,11 +22,11 @@ bio: My research interests include developing and deploying motion planning and 
 
 # Interests to show in About widget
 interests:
-- Field Robotics, 
-- Navigation, Locomotion and Mobile Manipulation,
-- Planning and learning under uncertainty,
-- Motion planning and control,
-- Robot world interaction
+- Field robotics
+- Field mobile manipulation in deformable natural environments
+- Motion planning and navigation in complex environments
+- Planning and learning under uncertainty
+- Legged and climbing robots
 
 # Education to show in About widget
 education:
@@ -82,7 +82,9 @@ email: "tirtha.bandy@gmail.com"
 highlight_name: true
 ---
 
-Tirtha is a Senior Research Scientist at the Robotics and Autonomous Systems Group (RASG) focusing on robust robot locomotion and mobility for field robots. At RASG, he is the principal research investigator for climbing robotics where he explores the interplay between robust adhesion, robot morphology and mobility of high dimensional multi-limbed robots in complex 3-D discontinuous natural and man-made structures. In this capacity he supervises PhD students, leads and contributes to various research and industry projects on the topic of locomotion and robot navigation.
+Tirtha is a Principal Research Scientist at CSIRO Robotics, CSIRO Technology, where since 2023 he has led the Robotic Autonomy Team in the Cyber Physical Systems Program. He established the Robot-World Interaction theme at CSIRO Robotics, which develops manipulation and mobile manipulation for field and indoor robots that work alongside people, both in the lab and in the field. His current research focuses on field mobile manipulation in deformable natural environments such as vegetation and soil, learning-based manipulation of tree branches and plant clusters, and field robots that help human scientists collect samples. He supervises PhD students and leads research and industry projects on robot mobility, manipulation and navigation.
+
+He was previously the principal research investigator for climbing robotics at CSIRO, exploring the interplay between robust adhesion, robot morphology and mobility of high-dimensional multi-limbed robots in complex 3-D natural and man-made structures.
 
 Prior to joining CSIRO, he was a post-doctoral fellow at SMART, Singapore developing mobility on demand solutions for self-driving vehicles that took into account pedestrian intentions to navigate safely in a crowded environment.  He also led the work in SMART on navigation on autonomous surface vessels in choppy Singapore waters.
 

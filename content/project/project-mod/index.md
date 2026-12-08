@@ -5,7 +5,7 @@ summary: The project developed the  science and system of autonomy for mobility 
 tags:
 - AGV
 # - Navigation
-date: "2010-04-01#"
+date: "2010-04-01"
 
 # Optional external URL for project (replaces project detail page).
 external_link: ""

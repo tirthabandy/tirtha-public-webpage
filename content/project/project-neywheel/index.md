@@ -4,7 +4,7 @@ title: Modular Field Robots
 summary: The project developed science and modular system architechture for rapied field deployable systems.
 tags:
 - neywheel
-date: "2016"
+date: "2016-01-01"
 
 # Optional external URL for project (replaces project detail page).
 external_link: ""

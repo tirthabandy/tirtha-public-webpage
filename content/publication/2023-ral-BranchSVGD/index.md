@@ -6,7 +6,7 @@ authors:
 - Jason Williams
 - Paulo Borges
 - Fabio Ramos
-date: "2023-01-01"
+date: "2024-02-01"
 # doi: "10.15607/RSS.2021.XVII.058"
 # isbn: "979-8-3503-2365-8/23"
 
@@ -17,11 +17,11 @@ date: "2023-01-01"
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
 # 3 = Preprint / Working Paper; 4 = Report; 5 = Book; 6 = Book section;
 # 7 = Thesis; 8 = Patent
-publication_types: ["3"]
+publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-# publication: 2023 IEEE International Conference on Robotics and Automation 
-# publication_short: ICRA 2023
+publication: "IEEE Robotics and Automation Letters, vol. 9, no. 2, pp. 1748-1755"
+publication_short: "RA-L 2024"
 
 abstract: We propose to use a simulation driven inverse inference approach to model the joint dynamics of tree branches under manipulation. Learning branch dynamics and gaining the ability to manipulate deformable vegetation can help with occlusion-prone tasks, such as fruit picking in dense foliage, as well as moving overhanging vines and branches for navigation in dense vegetation. The underlying deformable tree geometry is encapsulated as coarse spring abstractions executed on parallel, non-differentiable simulators. The implicit statistical model de- fined by the simulator, reference trajectories obtained by actively probing the ground truth, and the Bayesian formalism, together guide the spring parameter posterior density estimation. Our non-parametric inference algorithm, based on Stein Variational Gradient Descent, incorporates biologically motivated assumptions into the inference process as neural network driven learnt joint priors; moreover, it leverages the finite difference scheme for gradient approximations. Real and simulated experiments confirm that our model can predict deformation trajectories, quantify the estimation uncertainty, and it can perform better when base-lined against other inference algorithms, particularly from the Monte Carlo family. The model displays strong robustness properties in the presence of heteroscedastic sensor noise; furthermore, it can generalise to unseen grasp locations.
 

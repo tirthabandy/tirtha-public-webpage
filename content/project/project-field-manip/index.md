@@ -4,7 +4,7 @@ title: Robot Vegetation Physical Interaction
 summary: The project develops science of modeling plant deformations for manipulation and navigation in natural environments.
 tags:
 - Field Manipulation
-date: "2022"
+date: "2022-01-01"
 
 # Optional external URL for project (replaces project detail page).
 external_link: ""
